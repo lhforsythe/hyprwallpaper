@@ -2,8 +2,8 @@
 ##### A GUI for hyprpaper and linuxwallpaper-engine written in C++ and GTK
 ---
 
-<img width="960" height="1046" alt="image" src="https://github.com/user-attachments/assets/595dbde1-f8e4-4750-834a-b9da8c97515a" />
 <img width="955" height="1027" alt="image" src="https://github.com/user-attachments/assets/316f6482-17dd-4e92-9796-cb97aa3c5cdf" />
+<img width="960" height="1046" alt="image" src="https://github.com/user-attachments/assets/595dbde1-f8e4-4750-834a-b9da8c97515a" />
 
 ### Required Dependencies:
 hyprpaper and linuxwallpaper-engine must both be installed. A few other dependencies are needed if building from source.
