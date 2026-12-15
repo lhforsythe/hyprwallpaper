@@ -18,3 +18,6 @@ To-do.
 
 ### First launch:
 After launching, a directory called "Wallpapers" will be placed within $HOME/Photos (if there isn't already one). Place all wallpapers within this directory. Any sub-directories created within this folder will show up as wallpaper categories within the app (it treats sub-directories as differing wallpaper categories).
+
+### reason for dev:
+'cause I don't like AI very much and there has been a huge influx of AI-generated linuxwallpaper-engine/hyprpaper GUIs that are both glitchy and inefficient (not saying that mine isn't). This one was developed as a passion project, where AI was only used in learning a few things with the GTKmm library. all code is mine, lol.
