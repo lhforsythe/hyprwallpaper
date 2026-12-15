@@ -9,7 +9,7 @@
 hyprpaper and linuxwallpaper-engine must both be installed. A few other dependencies are needed if building from source.
 ### Installation:
 To-do.
-#### Building from source:
+### Building from source:
 1. git clone this repository
 2. cd into it
 3. ``cmake .``
