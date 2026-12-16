@@ -7,7 +7,7 @@
 
 ### Required Dependencies:
 To build, you'll need ``gtkmm-4.0`` and ``build-tools`` (cmake).
-To actually use the app, you'll also need to ensure both ``hyprpaper`` and ``linuxwallpaper-engine`` are installed. You technically could only install one, depending on how you want to use the app, but hyprpaper is required for loading local wallpapers, and linuxwallpaper-engine is required for loading wallpaper engine.
+To actually use the app, you'll also need to ensure both ``hyprpaper`` and ``linuxwallpaper-engine`` are installed. You technically could only install one, depending on how you want to use the app, but hyprpaper is required for loading local wallpapers, and linuxwallpaper-engine is required for loading wallpaper engine (actually, it'll error out if you don't have both, but I'll fix this).
 
 ### Installation:
 To-do.
