@@ -6,7 +6,9 @@
 <img width="960" height="1046" alt="image" src="https://github.com/user-attachments/assets/595dbde1-f8e4-4750-834a-b9da8c97515a" />
 
 ### Required Dependencies:
-hyprpaper and linuxwallpaper-engine must both be installed. A few other dependencies are needed if building from source.
+To build, you'll need ``gtkmm-4.0`` and ``build-tools`` (cmake).
+To actually use the app, you'll also need to ensure both ``hyprpaper`` and ``linuxwallpaper-engine`` are installed. You technically could only install one, depending on how you want to use the app, but hyprpaper is required for loading local wallpapers, and linuxwallpaper-engine is required for loading wallpaper engine.
+
 ### Installation:
 To-do.
 ### Building from source:
